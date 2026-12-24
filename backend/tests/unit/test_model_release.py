@@ -31,15 +31,15 @@ def aggregate():
 @pytest.mark.parametrize(
     "url",
     [
-        "http://agentes-sol-foundry.openai.azure.com/openai/v1/",
+        "http://fixture-resource.openai.azure.com/openai/v1/",
         "https://evil.example/openai/v1/",
-        "https://agentes-sol-foundry.openai.azure.com.evil.example/openai/v1/",
-        "https://secret@agentes-sol-foundry.openai.azure.com/openai/v1/",
-        "https://agentes-sol-foundry.openai.azure.com:444/openai/v1/",
-        "https://agentes-sol-foundry.openai.azure.com/openai/v1/?proxy=other",
-        "https://agentes-sol-foundry.openai.azure.com/openai/v1/#fragment",
-        "https://agentes-sol-foundry.services.ai.azure.com/api/projects/agentes-sol",
-        "https://agentes-sol-foundry.openai.azure.com/openai/v1/\n",
+        "https://fixture-resource.openai.azure.com.evil.example/openai/v1/",
+        "https://secret@fixture-resource.openai.azure.com/openai/v1/",
+        "https://fixture-resource.openai.azure.com:444/openai/v1/",
+        "https://fixture-resource.openai.azure.com/openai/v1/?proxy=other",
+        "https://fixture-resource.openai.azure.com/openai/v1/#fragment",
+        "https://fixture-resource.services.ai.azure.com/api/projects/fixture-project",
+        "https://fixture-resource.openai.azure.com/openai/v1/\n",
     ],
 )
 def test_runtime_endpoint_allowlist_rejects_unapproved_routes(url):

@@ -80,6 +80,8 @@ A [política de segurança](../SECURITY.md), reúne o contato para relatos e o e
 
 Recibos, relatórios históricos, manifests, fixtures, código e licenças permanecem fora da revisão editorial. Datas e hashes nesses artefatos descrevem o estado original; reformatação de Markdown vivo não refaz uma execução passada. As capturas históricas mantêm sua proveniência, e a apresentação atual preserva recortes curtos com foco legível.
 
+Exceção: em 24/12/2026, o host e o projeto do Azure usados como entrada de teste foram trocados por `fixture-resource` e `fixture-project` em seis relatórios JUnit de `docs/evidence`: `backend-final.xml`, `review-backend.xml`, `review-backend-baseline.xml`, `publication/backend.xml`, `publication/backend-release.xml` e `security-review-20261003/backend.xml`. Os resultados não mudaram.
+
 O [padrão compartilhado](padrao-documentacao.md) trata da apresentação; este registro trata de fatos e limites. Alterar código, versões, dados ou serviços exige nova conferência das afirmações correspondentes.
 
 O [protocolo de evals](../evals/README.md) e o [documento de exemplo](../frontend/public/examples/documento-exemplo.md) continuam byte a byte preservados porque seus hashes participam de manifests.

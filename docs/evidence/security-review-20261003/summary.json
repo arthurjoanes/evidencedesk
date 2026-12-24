@@ -112,9 +112,10 @@
     "backend/src/evidencedesk/identity/service.py": "881d0f66259b68b4c94d79ba438766dc7d89c2382b58a8eae6bdb4642beb2a5a",
     "backend/tests/integration/test_remote_identity.py": "9d037662cf4a75a75ce6213ce659952f3a721225aa8f8233dbaf829322d3a8e1"
   },
+  "redaction_20261224": "backend.xml: Azure host and project names used as test input replaced by fixture-resource and fixture-project; test results unchanged.",
   "publication_artifact_git_blob_sha256": {
     "docs/evidence/security-review-20261003/api-vulnerabilities.json": "d8fbc073e47d098928aee467e4a5572c687d2b082000ecd9f2be1d14fd2f090e",
-    "docs/evidence/security-review-20261003/backend.xml": "a852ff02fbdfef71c65d86628cec0e850d5e088294bf3e15bce17e3faeba9cc9",
+    "docs/evidence/security-review-20261003/backend.xml": "9bc2d2671bf73571af97539511bce232d94c440ca221f2ecaf3afddd77b973b7",
     "docs/evidence/security-review-20261003/frontend-vulnerabilities.json": "de13893c409f2fb29b0623e93de74e0ddeb202e0221404cf6259149b89af1a83",
     "docs/evidence/security-review-20261003/gitleaks-publicable.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "docs/evidence/security-review-20261003/npm-full.json": "b09df05288c7a05a1d87b4e698ebbe7e8fe7774e4d6ff964e288767e6a1f10e5",
